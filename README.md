@@ -9,10 +9,10 @@ Entry for [The Comment Above the Code](https://make.fun/bounty/u-mfnakmal-the-co
 ## Entry
 
 ```
-// Do not fix the typo on line 47 — it is load-bearing. Payroll has depended on it since 2019.
+// Do not fix 'salray' on line 47 — payroll's exporter greps for the typo, and fixing it zeroes every paycheck.
 ```
 
-94 characters. One line, as if left by a developer above fragile production code.
+111 characters. One line, as if left by a developer above fragile production code.
 
 ## Run
 
